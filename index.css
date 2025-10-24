@@ -1,0 +1,114 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #fff;
+    
+}
+.logo{
+    width: 200px;
+    height: 100px;
+
+}
+.left-box{
+    display: grid;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 30px;
+    
+}
+.left-box{
+    padding-right: 50px;
+    display: grid;
+    justify-content: space-between;
+    align-items: center;
+   
+    
+}
+.input{
+    display: grid;
+    justify-content: space-between;
+    gap: 10px;
+    padding-bottom: 10px;
+    width:50%;
+    box-shadow: 0px 2px 15px rgb(0 0 0 / 10%);;
+   
+    
+    
+
+}
+.Login{
+    text-indent: bold;
+    
+}.input-1{
+    height: 50px;
+   padding-left: 10px;
+    border-radius: 5px;
+    width: 385px;
+    background-color: #e8f0FE;
+    border: none;
+    position: relative;
+    
+}
+.fa-regular{
+    position: absolute;
+    padding: 20px 350px;
+    
+}
+.input-2{
+    height: 50px;
+   padding-left: 10px;
+    border-radius: 5px;
+    border: none;
+    background-color: #e8f0FE;
+    
+}
+
+
+.btn-1{
+   background-color: rgb(27, 204, 27); 
+   color: #fff;
+   border: none;
+   width: 400px;
+   height: 50px;
+}
+.btn-1:hover{
+    background-color: black;
+    color: #fff;
+
+}
+.school-image{
+  width: 150%;
+  height: 100%;
+   
+}
+.hint{
+    padding-top: 20px;
+    font-size: 12px;
+    color: gray;
+}
+.hint:hover{
+    text-decoration-line: underline;
+}
+@media(max-width: 600px){
+    .left-box{
+      position: absolute;
+      padding-bottom: 20%; 
+      padding-left: 20%; 
+    }
+    .school-image{
+        padding-top: 155%;
+        width: 104%;
+        height:200% ;
+        
+    }
+    body{
+        justify-content: center;
+        align-items: center;
+        padding: 0px 20px;
+    }
+}
+    
+
+
+
